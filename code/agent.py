@@ -459,6 +459,24 @@ class CampaignAgent:
 
         rationale = " ".join(parts)
 
+        # Optional live LLM refinement for rationale/creative wording when explicitly enabled
+        if self.llm.live_llm and self.llm.provider != "deterministic-local":
+            llm_out = self.llm.complete_json(
+                f"{case_id}_{as_of}",
+                json.dumps({
+                    "question": question,
+                    "allocations": allocations,
+                    "unallocated_budget_usd": unallocated,
+                    "decision_metrics": decision_metrics,
+                    "comparisons": comparisons,
+                    "creative_recommendations": creative_recs,
+                    "draft_rationale": rationale,
+                }),
+            )
+            if isinstance(llm_out, dict) and llm_out.get("rationale"):
+                rationale = llm_out["rationale"]
+
+        # Deduplicate evidence_refs preserving order
         seen_refs = set()
         dedup_refs = []
         for ref in evidence_refs:
@@ -466,6 +484,7 @@ class CampaignAgent:
             if key not in seen_refs:
                 seen_refs.add(key)
                 dedup_refs.append(ref)
+
         return {
             "row": {
                 "case_id": case_id,
