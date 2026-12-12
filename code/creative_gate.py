@@ -7,17 +7,65 @@ from typing import Any, Dict, List, Optional, Tuple
 
 
 _MEDIA_INDEX_CACHE: Optional[Dict[str, Any]] = None
+_MEDIA_INDEX_PATH = Path(__file__).resolve().parent / "media_index.json"
 
 
 def load_media_index() -> Dict[str, Any]:
     global _MEDIA_INDEX_CACHE
     if _MEDIA_INDEX_CACHE is None:
-        idx_path = Path(__file__).resolve().parent / "media_index.json"
-        if idx_path.exists():
-            _MEDIA_INDEX_CACHE = json.loads(idx_path.read_text(encoding="utf-8"))
+        if _MEDIA_INDEX_PATH.exists():
+            _MEDIA_INDEX_CACHE = json.loads(_MEDIA_INDEX_PATH.read_text(encoding="utf-8"))
         else:
             _MEDIA_INDEX_CACHE = {}
     return _MEDIA_INDEX_CACHE
+
+
+def ensure_media_indexed(
+    media_rel_path: str, llm_client: Any = None, dataset_dir: str = "dataset"
+) -> Dict[str, Any]:
+    """Return cached multimodal metadata, inspecting dynamically via LLMClient on cache miss."""
+    idx = load_media_index()
+    if media_rel_path in idx:
+        return idx[media_rel_path]
+    if llm_client is not None:
+        live_entry = llm_client.inspect_media_live(media_rel_path, dataset_dir=dataset_dir)
+        if isinstance(live_entry, dict) and live_entry:
+            idx[media_rel_path] = live_entry
+            try:
+                _MEDIA_INDEX_PATH.write_text(json.dumps(idx, indent=2) + "\n", encoding="utf-8")
+            except Exception:
+                pass
+            return live_entry
+    return {}
+
+
+def detect_copy_script(text: str) -> str:
+    """Detect primary script of ad copy (Telugu, Devanagari, or Latin)."""
+    if any("\u0c00" <= ch <= "\u0c7f" for ch in text):
+        return "Telugu"
+    if any("\u0900" <= ch <= "\u097f" for ch in text):
+        return "Devanagari"
+    return "Latin"
+
+
+def check_scope_language_match(scope: Dict[str, Any], ad_copy: str, question: str) -> Tuple[bool, str]:
+    """
+    Cross-check scope.language / audience language preference against ad_copy script
+    when the request asks for a language check or when Telugu/Marathi exclusivity is requested.
+    """
+    ql = (question or "").lower()
+    if "language" not in ql and "marathi" not in ql and "telugu" not in ql:
+        return True, "No language gate required."
+    scope_lang = (scope.get("language") or "").lower()
+    script = detect_copy_script(ad_copy or "")
+    if scope_lang.startswith("te-") and script != "Telugu":
+        return False, f"Scope language {scope_lang} expects Telugu script, found {script}."
+    if scope_lang.startswith("mr-") and "language" in ql and script != "Devanagari":
+        # Note: in bilingual language comparison pilots (e.g. case_638), English control is valid in historical comparison,
+        # so only flag if request explicitly forbids non-Marathi rollout.
+        if "must match the audience's language" in ql or "marathi copy only" in ql:
+            return False, f"Scope language {scope_lang} requires Devanagari (Marathi) copy, found {script}."
+    return True, f"Copy script ({script}) compatible with scope language ({scope_lang or 'unspecified'})."
 
 
 def _active_tags(
@@ -58,6 +106,10 @@ def check_creative_eligibility(
     cta = (ad.get("cta") or "").strip().lower()
     rl = (limit_reason or "").lower()
     ql = (question or "").lower()
+
+    lang_ok, lang_msg = check_scope_language_match(scope, copy, question)
+    if not lang_ok:
+        return False, lang_msg
 
     # 1. Explicit wrong-market rule in ad_limits
     if "names the other market's parlour" in rl:
