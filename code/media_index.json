@@ -145,5 +145,80 @@
     "tags": [
       "financial_services_pdf"
     ]
+  },
+  "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+    "media_type": "image",
+    "visual_summary": "Creator holding compact black open-ear clip earbud directly toward camera with caption overlay 'The Anker' and headline citing Mrwhosetheboss Tested.",
+    "tags": [
+      "peer_creative",
+      "close_up_clip_product_demo",
+      "third_party_test_quote"
+    ]
+  },
+  "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+    "media_type": "image",
+    "visual_summary": "Best Buy holiday ad showing Garmin Fenix watch on yellow gift-tag badge with 'Save $250' discount callout and hanging ornaments.",
+    "tags": [
+      "peer_creative",
+      "bundled_price_discount_250",
+      "gift_tag_visual"
+    ]
+  },
+  "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+    "media_type": "image",
+    "visual_summary": "Lindt Christmas tree wrapped in branded red ribbon with wrapped gift boxes and headline 'Chocolate Gifts Delivered to your Door'.",
+    "tags": [
+      "peer_creative",
+      "holiday_gift_delivery_visual"
+    ]
+  },
+  "media/square/merchant-payment-setup-1430259711995845.jpg": {
+    "media_type": "image",
+    "visual_summary": "Split layout with 'Easy to set up. Ready to sell.' above a counter-service food stall using a Square POS terminal.",
+    "tags": [
+      "peer_creative",
+      "live_merchant_pos_checkout"
+    ]
+  },
+  "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+    "media_type": "image",
+    "visual_summary": "Close-up of phone camera bar glowing teal notification light with 'You're glowing 10:01 AM' messaging bubble overlay.",
+    "tags": [
+      "peer_creative",
+      "feature_demo_notification_bubble"
+    ]
+  },
+  "media/meesho/first-order-offer-953573607005202.jpg": {
+    "media_type": "image",
+    "visual_summary": "Apparel product flat-lay with 'Up to 35% off on your first order' + free delivery incentive in copy.",
+    "tags": [
+      "peer_creative",
+      "bundled_first_order_discount_and_free_delivery"
+    ]
+  },
+  "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+    "media_type": "image",
+    "visual_summary": "Rear doors of white Ford E-Transit Custom open with stacked delivery crates being handed between workers at dusk, bold blue headline 'CLOCK IN, FULLY CHARGED' and 'ALL-ELECTRIC FORD E-TRANSIT CUSTOM'.",
+    "tags": [
+      "peer_creative",
+      "working_fleet_loading_scene",
+      "electric_model_badge"
+    ]
+  },
+  "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+    "media_type": "image",
+    "visual_summary": "Customer holding breakfast sandwich and iced coffee with '$6 Meal Deal' text overlay.",
+    "tags": [
+      "peer_creative",
+      "bundled_price_deal_6_dollars"
+    ]
+  },
+  "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+    "media_type": "image",
+    "visual_summary": "Three New Balance shopping bags with headline 'Up to 40% off select styles' and fine-print validity window.",
+    "tags": [
+      "peer_creative",
+      "bundled_40_pct_storewide_discount"
+    ]
   }
 }
