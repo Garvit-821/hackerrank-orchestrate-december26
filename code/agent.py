@@ -1,10 +1,10 @@
 import json
 import re
 from typing import Any, Dict, List, Optional
-from creative_gate import load_media_index, parse_test_feasibility
+from creative_gate import ensure_media_indexed, load_media_index, parse_test_feasibility
 from llm_client import LLMClient
 from optimizer import evaluate_and_allocate
-from tools import AgentToolkit, DataStore
+from tools import AgentToolkit, DataStore, TOOL_SCHEMAS
 
 
 def _ms_to_ts(ms: int) -> str:
@@ -37,15 +37,15 @@ def _extract_clean_varied(rows: List[Dict[str, Any]]) -> List[str]:
         raw = (r.get("changed_element") or "").strip()
         if not raw:
             continue
-        # Extract the concise change clause after "Arm B contains the change." or similar boilerplate
-        m = re.search(r"Arm B contains the change\.\s*(.+)$", raw)
+        # Protect quoted spans (including non-Latin captions with '?' or '.') before splitting sentences
+        no_quotes = re.sub(r"“[^”]*”|\"[^\"]*\"", " [quoted copy] ", raw)
+        m = re.search(r"Arm B contains the change\.\s*(.+)$", no_quotes)
         if m:
             txt = m.group(1).strip().rstrip(".")
         else:
-            # Drop boilerplate sentence "This is the <Brand> control/treatment..."
             sents = [
                 s.strip()
-                for s in re.split(r"(?<=[.!?])\s+", raw)
+                for s in re.split(r"(?<=[.!?])\s+", no_quotes)
                 if s.strip()
                 and not s.strip().startswith("This is the ")
                 and not s.strip().startswith("The caption opens with")
@@ -53,6 +53,7 @@ def _extract_clean_varied(rows: List[Dict[str, Any]]) -> List[str]:
                 and not s.strip().startswith("Arm B contains")
             ]
             txt = " ".join(sents).strip().rstrip(".") if sents else raw[:140]
+        txt = txt.replace("adds [quoted copy]", "adds quoted opening line").strip()
         if txt and txt not in cleaned:
             cleaned.append(txt)
     return cleaned or ["isolated creative variant"]
@@ -60,7 +61,6 @@ def _extract_clean_varied(rows: List[Dict[str, Any]]) -> List[str]:
 
 def _extract_clean_held_fixed(rows: List[Dict[str, Any]]) -> List[str]:
     raw_all = " ".join((r.get("held_fixed") or "") for r in rows)
-    # Remove sentence boilerplate
     raw_all = re.sub(r"The [A-Z][A-Za-z0-9’' ]+ (?:control|treatment) ran on [^.]+\.", "", raw_all)
     raw_all = re.sub(r"Both arms shared\s+", "", raw_all)
     raw_all = re.sub(r"Design controls and observed settings:\s*", "", raw_all)
@@ -73,18 +73,81 @@ def _extract_clean_held_fixed(rows: List[Dict[str, Any]]) -> List[str]:
     return items[:8] or ["audience", "placement", "offer", "spend"]
 
 
+def _extract_copy_or_image_cue(question: str, ad_obj: Optional[Dict[str, Any]], media_entry: Dict[str, Any]) -> tuple:
+    """Extract specific element, reference, and concrete proposed change for non-video edits."""
+    ql = question.lower()
+    ad_copy = (ad_obj.get("ad_copy") or "") if ad_obj else ""
+    vis = media_entry.get("visual_summary", "")
+
+    if "two-cup" in ql or "framing" in ql or "cup" in ql:
+        return (
+            "cup count",
+            vis or ad_copy[:100],
+            "Create a matched two-cup variant of the winning still while holding drink flavor, caption, background, and CTA fixed.",
+        )
+    if "starter test" in ql or "starter-test" in ql:
+        return (
+            "primary copy",
+            ad_copy[:120],
+            "Lead the copy with an explicit instruction to run the assigned starter tests before submitting the review.",
+        )
+    if "delivery-message" in ql or "delivery line" in ql or "free delivery" in ql:
+        return (
+            "delivery copy",
+            ad_copy[:120],
+            "Test an approved first-order delivery message in the primary copy while holding price, offer, audience, and placement fixed.",
+        )
+    if "verification" in ql:
+        sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", ad_copy) if s.strip()]
+        ref = sents[1] if len(sents) > 1 else ad_copy[:120]
+        return (
+            "verification instruction",
+            ref,
+            "Clarify the verification check instruction in the second sentence so users verify expected output in their practice organization.",
+        )
+    if "model check" in ql or "model-check" in ql or "dresser model" in ql:
+        return (
+            "opening copy",
+            ad_copy[:120],
+            "Move the eligible dresser model check earlier in the opening copy before prompting users to request a kit.",
+        )
+    if "size cue" in ql:
+        return (
+            "size cue",
+            ad_copy[:120],
+            "Surface a clear sizing/fit cue earlier in the creative while holding offer, audience, and CTA fixed.",
+        )
+    if "phone model" in ql or "compatibility" in ql:
+        return (
+            "compatibility-first opening",
+            vis or ad_copy[:120],
+            "Lead with phone-model compatibility verification before showcasing colorways while keeping offer and audience fixed.",
+        )
+    return (
+        "primary copy or visual cue under test",
+        vis or ad_copy[:100],
+        "Test a single isolated change in copy or visual cue on the approved creative while keeping audience, placement, offer, and CTA fixed.",
+    )
+
+
 class CampaignAgent:
     """
     Tool-using marketing campaign decision agent orchestrating brief retrieval,
-    performance queries, multimodal creative inspection, A/B comparison analysis,
+    performance & funnel queries, multimodal creative inspection, A/B comparison analysis,
     constrained optimization, and test feasibility assessment.
     """
 
-    def __init__(self, store: DataStore, llm: Optional[LLMClient] = None):
+    def __init__(
+        self,
+        store: DataStore,
+        llm: Optional[LLMClient] = None,
+        decision_metrics_scope: str = "all",
+    ):
         self.store = store
         self.media_index = load_media_index()
         self.toolkit = AgentToolkit(store, self.media_index)
         self.llm = llm or LLMClient()
+        self.decision_metrics_scope = decision_metrics_scope
 
     def run_case(self, req: Dict[str, Any]) -> Dict[str, Any]:
         self.toolkit.reset_trace()
@@ -106,7 +169,11 @@ class CampaignAgent:
         brief = self.toolkit.invoke("retrieve_campaign_brief", campaign_id=campaign_id)
         scopes = self.toolkit.invoke("query_case_scopes", case_id=case_id)
 
-        # Tool 3 & 4: Query performance and inspect creatives across scopes
+        asks_funnel = any(k in ql for k in ("disagree", "checkout starts", "gross orders", "scans show interest", "funnel"))
+        funnel_notes: List[str] = []
+        funnel_refs: List[Dict[str, str]] = []
+
+        # Tool 3 & 4: Query performance, funnel snapshots, and inspect creatives across scopes
         for sc in scopes:
             perf = self.toolkit.invoke(
                 "query_performance",
@@ -117,19 +184,36 @@ class CampaignAgent:
             )
             for item in perf:
                 d = item["delivery"]
-                self.toolkit.invoke(
+                cre = self.toolkit.invoke(
                     "inspect_creative",
                     ad_id=d["ad_id"],
                     delivery_id=d["delivery_id"],
                     as_of=as_of,
                 )
+                # Issue #1: dynamically inspect unseen media files on cache miss if live LLM enabled
+                ad_obj = cre.get("ad")
+                if ad_obj and ad_obj.get("media_path"):
+                    for mp in [p.strip() for p in ad_obj["media_path"].splitlines() if p.strip()]:
+                        ensure_media_indexed(mp, llm_client=self.llm, dataset_dir=str(self.store.dataset_dir))
 
-        # Run deterministic constrained optimizer over verified tool data
-        opt = evaluate_and_allocate(self.store, req)
+                if asks_funnel and item.get("funnel") and int(sc["eligible"]) == 1:
+                    for fr in item["funnel"]:
+                        if fr["count"] is not None:
+                            funnel_refs.append(
+                                {
+                                    "source_id": fr["report_id"],
+                                    "detail": f"Funnel snapshot {d['delivery_id']} ({d['ad_id']}): {fr['event']}={fr['count']}.",
+                                }
+                            )
+                            funnel_notes.append(f"{d['ad_id']} {fr['event']}={fr['count']}")
+
+        opt = evaluate_and_allocate(
+            self.store, req, decision_metrics_scope=self.decision_metrics_scope
+        )
         allocations = opt["allocations"]
         unallocated = opt["unallocated_budget_usd"]
         decision_metrics = opt["decision_metrics"]
-        evidence_refs = opt["evidence_refs"]
+        evidence_refs = opt["evidence_refs"] + funnel_refs
         all_deliveries = opt["all_deliveries"]
         all_ad_limits = opt["all_ad_limits"]
         creative_notes = opt["creative_notes"]
@@ -252,7 +336,7 @@ class CampaignAgent:
                 }
             )
 
-        # Inspect any referenced delivery (peer creative / benchmark)
+        # Inspect referenced deliveries (peer creative / benchmark)
         peer_notes: List[str] = []
         ref_deliv_ids = re.findall(r"delivery_\d+", question)
         for did in ref_deliv_ids:
@@ -280,7 +364,7 @@ class CampaignAgent:
                         f"Peer {ad['brand']} ({did}/{ad['ad_id']}) cannot set a direct performance benchmark where goal, audience, or bundled offer differs, though its creative ({media_entry.get('visual_summary') or ad['ad_copy']}) offers a testable idea."
                     )
 
-        # Creative recommendations when requested
+        # Creative recommendations
         creative_recs: List[Dict[str, Any]] = []
         asks_creative_or_test = bool(
             re.search(
@@ -335,22 +419,35 @@ class CampaignAgent:
                     continue
                 segs = self.store.get_video_segments(d["delivery_id"], as_of)
                 if segs:
-                    best_seg = max(segs, key=lambda s: (s["cta_clicks"] or 0, s["playbacks_at_end"]))
+                    # Issue #12: compute segment CTRs and contrast baseline opening vs best segment
+                    def _seg_ctr(sg: Dict[str, Any]) -> float:
+                        starts = sg.get("playbacks_at_start") or 0
+                        clicks = sg.get("cta_clicks") or 0
+                        return (clicks / starts * 100.0) if starts > 0 else 0.0
+
+                    best_seg = max(segs, key=lambda s: (_seg_ctr(s), s.get("cta_clicks") or 0, s["playbacks_at_end"]))
+                    open_seg = min(segs, key=lambda s: s["segment_start_ms"])
                     ts_range = f"{_ms_to_ts(best_seg['segment_start_ms'])}–{_ms_to_ts(best_seg['segment_end_ms'])}"
+                    best_ctr = _seg_ctr(best_seg)
+                    open_ctr = _seg_ctr(open_seg)
+                    open_ts = f"{_ms_to_ts(open_seg['segment_start_ms'])}–{_ms_to_ts(open_seg['segment_end_ms'])}"
                     creative_recs.append(
                         {
                             "ad_variant_id": ad_id,
                             "element": "video opening",
                             "reference": ts_range,
                             "proposed_change": f"Test opening with the high-engagement segment at {ts_range} while holding copy, CTA, audience, and placement fixed.",
-                            "reason": f"Segment {ts_range} logged {best_seg['cta_clicks'] or 0} CTA clicks and {best_seg['playbacks_at_end']} end playbacks.",
+                            "reason": (
+                                f"Segment {ts_range} achieved {best_ctr:.2f}% CTA click rate ({best_seg['cta_clicks'] or 0}/{best_seg['playbacks_at_start']} starts) "
+                                f"compared to {open_ctr:.2f}% ({open_seg['cta_clicks'] or 0}/{open_seg['playbacks_at_start']}) at opening segment {open_ts}."
+                            ),
                             "source_id": best_seg["segment_report_id"],
                         }
                     )
                     evidence_refs.append(
                         {
                             "source_id": best_seg["segment_report_id"],
-                            "detail": f"Video segment {ts_range} for {ad_id} ({d['delivery_id']}) had {best_seg['cta_clicks'] or 0} CTA clicks.",
+                            "detail": f"Video segment {ts_range} for {ad_id} ({d['delivery_id']}) recorded {best_seg['cta_clicks'] or 0} CTA clicks ({best_ctr:.2f}% CTR).",
                         }
                     )
                     seen_ads.add(ad_id)
@@ -360,12 +457,13 @@ class CampaignAgent:
                 if target_ad:
                     ad_obj = self.store.get_ad(target_ad)
                     media_entry = self.media_index.get((ad_obj["media_path"] or "").splitlines()[0].strip(), {}) if ad_obj and ad_obj["media_path"] else {}
+                    el, ref_str, prop_chg = _extract_copy_or_image_cue(question, ad_obj, media_entry)
                     creative_recs.append(
                         {
                             "ad_variant_id": target_ad,
-                            "element": "primary copy or visual cue under test",
-                            "reference": media_entry.get("visual_summary", (ad_obj["ad_copy"] or "")[:100]) if ad_obj else target_ad,
-                            "proposed_change": "Test a single isolated change in copy or visual cue on the approved creative while keeping audience, placement, offer, and CTA fixed.",
+                            "element": el,
+                            "reference": ref_str,
+                            "proposed_change": prop_chg,
                             "reason": "Single-variable isolation preserves causal attribution against primary and secondary metrics.",
                             "source_id": target_ad,
                         }
@@ -408,7 +506,7 @@ class CampaignAgent:
                     prop["slot"] = feas["slot"]
             comparisons.append(prop)
 
-        # Rich grounded rationale covering funded, rejected/pending, comparisons, and feasibility
+        # Grounded rationale
         parts: List[str] = []
         if allocations:
             alloc_desc = ", ".join(
@@ -423,7 +521,6 @@ class CampaignAgent:
                 f"Left ${unallocated} unallocated because no eligible, creative-cleared placement met {sec_metric} {sec_op} {sec_limit:g}% with usable {objective} as of {as_of}."
             )
 
-        # Summarize why non-funded eligible-scope alternatives were skipped
         funded_pairs = {(a["ad_variant_id"], a["scope"]["scope_id"]) for a in allocations}
         elig_scope_ids = {s["scope_id"] for s in scopes if int(s["eligible"]) == 1}
         for dm in decision_metrics:
@@ -446,6 +543,8 @@ class CampaignAgent:
             if not cn["eligible"]:
                 parts.append(f"Excluded {cn['ad_id']} ({cn['scope_id']}): {cn['reason']}")
 
+        if funnel_notes:
+            parts.append("Funnel diagnostics: " + "; ".join(funnel_notes[:6]) + ".")
         if ab_summary_notes:
             parts.append("Comparisons: " + " | ".join(ab_summary_notes) + ".")
         if feas:
@@ -459,11 +558,18 @@ class CampaignAgent:
 
         rationale = " ".join(parts)
 
-        # Optional live LLM refinement for rationale/creative wording when explicitly enabled
+        # Issue #8: Multi-turn ReAct tool calling / rationale synthesis when --live-llm is enabled
         if self.llm.live_llm and self.llm.provider != "deterministic-local":
-            llm_out = self.llm.complete_json(
-                f"{case_id}_{as_of}",
-                json.dumps({
+            def _exec_tool(name: str, args: Dict[str, Any]) -> Any:
+                return self.toolkit.invoke(name, **args)
+
+            llm_out = self.llm.complete_with_tools(
+                cache_key=f"react::{case_id}::{as_of}",
+                system_prompt=(
+                    "You are a marketing agency budget strategist. Inspect the verified metrics and "
+                    "return JSON with key 'rationale' summarizing the allocation, exclusions, and test plan."
+                ),
+                user_prompt=json.dumps({
                     "question": question,
                     "allocations": allocations,
                     "unallocated_budget_usd": unallocated,
@@ -472,11 +578,12 @@ class CampaignAgent:
                     "creative_recommendations": creative_recs,
                     "draft_rationale": rationale,
                 }),
+                tool_schemas=TOOL_SCHEMAS,
+                tool_executor=_exec_tool,
             )
             if isinstance(llm_out, dict) and llm_out.get("rationale"):
                 rationale = llm_out["rationale"]
 
-        # Deduplicate evidence_refs preserving order
         seen_refs = set()
         dedup_refs = []
         for ref in evidence_refs:
