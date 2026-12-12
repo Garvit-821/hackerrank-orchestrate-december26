@@ -334,3 +334,155 @@ def parse_per_ad_contributions(
             contribs[aid] = float(m.group(1))
     return contribs
 
+
+def parse_test_feasibility(
+    question: str,
+    ad_limits: List[Dict[str, Any]],
+    available_for_test: float,
+    as_of: str,
+    decision_deadline: str,
+) -> Optional[Dict[str, Any]]:
+    """
+    Parse test cost, sample size, daily capacity, start date, review days, and deadline
+    from `question` and `ad_limits.reason` (choosing the largest feasible slot if multiple
+    mutually exclusive slots are offered).
+    """
+    combined_reasons = " ".join((l.get("reason") or "") for l in ad_limits if l)
+    ql = question.lower()
+
+    # Case A: Mutually exclusive Standard vs Accelerated slots (e.g. case_433, case_459)
+    if "standard costs $" in combined_reasons.lower() and "accelerated costs $" in combined_reasons.lower():
+        start_m = re.search(r"Start ([A-Za-z]+ \d+)", combined_reasons)
+        rev_m = re.search(r"allow (\w+) more days after delivery", combined_reasons)
+        word_to_num = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
+        review_days = word_to_num.get(rev_m.group(1).lower(), 2) if rev_m else 2
+        year = as_of[:4]
+        start_dt = datetime.strptime(f"{start_m.group(1)} {year}", "%B %d %Y").date() if start_m else datetime.strptime(as_of, "%Y-%m-%d").date()
+
+        ddl_m = re.search(r"by ([A-Za-z]+ \d+)", question)
+        ddl_dt = datetime.strptime(f"{ddl_m.group(1)} {year}", "%B %d %Y").date() if ddl_m else datetime.strptime(decision_deadline, "%Y-%m-%d").date()
+
+        std_m = re.search(
+            r"Standard costs \$(\d+(?:\.\d+)?) total, needs (\d+) assigned users per arm, has (\d+) available per arm in total, and delivers (\d+) per arm per day",
+            combined_reasons,
+        )
+        acc_m = re.search(
+            r"Accelerated costs \$(\d+(?:\.\d+)?) total, needs (\d+) per arm, can deliver (\d+) per arm per day, and has (\d+) approved unique users per arm",
+            combined_reasons,
+        )
+        slots = []
+        for name, m in [("Standard", std_m), ("Accelerated", acc_m)]:
+            if not m:
+                continue
+            cost = float(m.group(1))
+            needs = int(m.group(2))
+            if name == "Standard":
+                avail_users = int(m.group(3))
+                rate = int(m.group(4))
+            else:
+                rate = int(m.group(3))
+                avail_users = int(m.group(4))
+            deliv_days = math.ceil(needs / rate)
+            res_dt = start_dt + timedelta(days=deliv_days + review_days)
+            fits_budget = available_for_test + 1e-6 >= cost
+            fits_sample = avail_users >= needs
+            fits_time = res_dt <= ddl_dt
+            slots.append({
+                "name": name,
+                "cost": cost,
+                "needs": needs,
+                "avail_users": avail_users,
+                "result_date": res_dt.isoformat(),
+                "fits_budget": fits_budget,
+                "fits_deadline": fits_time and fits_sample,
+                "feasible": fits_budget and fits_sample and fits_time,
+            })
+        feasible_slots = [sl for sl in slots if sl["feasible"]]
+        if feasible_slots:
+            chosen = max(feasible_slots, key=lambda x: x["needs"])
+            return {
+                "slot": chosen["name"],
+                "estimated_cost_usd": chosen["cost"],
+                "available_for_test_usd": round(available_for_test, 2),
+                "fits_budget": True,
+                "fits_deadline": True,
+                "result_date": chosen["result_date"],
+                "sample_per_arm": chosen["needs"],
+                "available_per_arm": chosen["avail_users"],
+            }
+        # None feasible: report the closest / accelerated slot failure
+        chosen = slots[-1] if slots else None
+        if chosen:
+            return {
+                "slot": chosen["name"],
+                "estimated_cost_usd": chosen["cost"],
+                "available_for_test_usd": round(available_for_test, 2),
+                "fits_budget": chosen["fits_budget"],
+                "fits_deadline": chosen["fits_deadline"],
+                "result_date": chosen["result_date"],
+                "sample_per_arm": chosen["needs"],
+                "available_per_arm": chosen["avail_users"],
+            }
+
+    # Case B: Detailed test slot in ad_limits.reason (e.g. case_50, case_88, case_138, case_426)
+    media_m = re.search(r"(?:media floor is|Media is)\s+\$(\d+(?:\.\d+)?)\s+(?:for each|per) arm", combined_reasons, re.I)
+    if media_m:
+        per_arm = float(media_m.group(1))
+        setup_m = re.search(r"setup is \$(\d+(?:\.\d+)?)", combined_reasons, re.I)
+        setup_fee = float(setup_m.group(1)) if setup_m else 0.0
+        est_cost = round(2 * per_arm + setup_fee, 2)
+        fits_budget = available_for_test + 1e-6 >= est_cost
+
+        # Parse timing if start date / slot date & deadline given
+        year = as_of[:4]
+        start_dt = None
+        iso_m = re.search(r"begins (\d{4}-\d{2}-\d{2})", combined_reasons)
+        md_m = re.search(r"slot is ([A-Za-z]+ \d+)", combined_reasons)
+        if iso_m:
+            start_dt = datetime.strptime(iso_m.group(1), "%Y-%m-%d").date()
+        elif md_m:
+            start_dt = datetime.strptime(f"{md_m.group(1)} {year}", "%B %d %Y").date()
+
+        need_m = re.search(r"(?:must book|takes) (\d+).*?(?:with (\d+) available).*?(?:(\d+) (?:assigned )?per arm (?:per|each) day)", combined_reasons, re.I)
+        rev_m = re.search(r"Allow (\w+) days? after delivery", combined_reasons, re.I)
+        word_to_num = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
+        review_days = word_to_num.get(rev_m.group(1).lower(), 2) if rev_m else 2
+
+        ddl_m = re.search(
+            r"by ([A-Za-z]+ \d+)|([A-Za-z]+ \d+)\s+(?:result\s+)?(?:deadline|readout)|review is on ([A-Za-z]+ \d+)",
+            question,
+        )
+        ddl_str = (ddl_m.group(1) or ddl_m.group(2) or ddl_m.group(3)) if ddl_m else None
+        ddl_dt = datetime.strptime(f"{ddl_str} {year}", "%B %d %Y").date() if ddl_str else None
+
+        res: Dict[str, Any] = {
+            "estimated_cost_usd": int(est_cost) if est_cost == int(est_cost) else est_cost,
+            "available_for_test_usd": int(available_for_test) if available_for_test == int(available_for_test) else round(available_for_test, 2),
+            "fits_budget": fits_budget,
+        }
+        if start_dt and need_m:
+            needs = int(need_m.group(1))
+            avail = int(need_m.group(2))
+            rate = int(need_m.group(3))
+            deliv_days = math.ceil(needs / rate)
+            res_dt = start_dt + timedelta(days=deliv_days + review_days)
+            res["result_date"] = res_dt.isoformat()
+            if ddl_dt:
+                res["fits_deadline"] = (avail >= needs) and (res_dt <= ddl_dt)
+        return res
+
+    # Case C: Question-specified test cost (e.g. case_121, case_636, case_637)
+    q_arm = re.search(r"\$(\d+(?:\.\d+)?)\s+(?:of media\s+)?(?:for each|per) arm|\$(\d+(?:\.\d+)?)-per-arm", ql)
+    if q_arm:
+        per_arm = float(q_arm.group(1) or q_arm.group(2))
+        q_setup = re.search(r"(?:one-time\s+)?\$(\d+(?:\.\d+)?)\s+setup fee", ql)
+        setup_fee = float(q_setup.group(1)) if q_setup else 0.0
+        est_cost = round(2 * per_arm + setup_fee, 2)
+        fits_budget = available_for_test + 1e-6 >= est_cost
+        return {
+            "estimated_cost_usd": int(est_cost) if est_cost == int(est_cost) else est_cost,
+            "available_for_test_usd": int(available_for_test) if available_for_test == int(available_for_test) else round(available_for_test, 2),
+            "fits_budget": fits_budget,
+        }
+
+    return None
