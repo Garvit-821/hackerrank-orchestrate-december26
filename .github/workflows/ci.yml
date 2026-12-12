@@ -1,0 +1,29 @@
+name: Whole-Agent CI & Regression
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run unit tests
+        run: python3 -m unittest discover -s code/evaluation -p "test_unit.py" -v
+      - name: Run full 500-case campaign agent
+        run: python3 code/main.py --input dataset/marketing_requests.csv --output output.csv --workers 4
+      - name: Run three-pillar whole-agent evaluator
+        run: python3 code/evaluation/main.py --requests dataset/marketing_requests.csv --output output.csv --report code/evaluation/evaluation.md
+      - name: Run 37-sample and scored edge-case regression suite
+        run: python3 code/evaluation/test_samples.py
+      - name: Package and verify bit-for-bit reproduction
+        run: python3 code/package_submission.py
