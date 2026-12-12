@@ -146,7 +146,7 @@ def evaluate_and_allocate(store: DataStore, req: Dict[str, Any]) -> Dict[str, An
     # Question-level rules
     min_conf_m = re.search(r"at least (\d+) confirmed outcomes", ql)
     min_confirmed_outcomes = int(min_conf_m.group(1)) if min_conf_m else 0
-    is_block_quote = False
+    is_block_quote = ("no partial blocks" in ql) or ("at most one complete block" in ql)
     is_full_budget_alt = ("full-budget alternatives" in ql) or (
         objective == "net_value" and "project whole qualifying outcomes" in ql
     )
