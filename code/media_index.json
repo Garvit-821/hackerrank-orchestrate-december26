@@ -1,0 +1,149 @@
+{
+  "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+    "media_type": "image",
+    "visual_summary": "Amul Ice-cream Parlour storefront photo in the upper 76% with headline 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and a bottom footer displaying 'PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136' (another market's address).",
+    "tags": [
+      "storefront_photo",
+      "wrong_market_address_bottom_24_pct",
+      "top_76_pct_excludes_address",
+      "sambhajinagar_address"
+    ]
+  },
+  "media/amul/parbhani-parlour-1705825387657865.jpg": {
+    "media_type": "image",
+    "visual_summary": "Amul Parbhani parlour creative.",
+    "tags": [
+      "parbhani_parlour"
+    ]
+  },
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+    "media_type": "image",
+    "visual_summary": "White Nike Air Monarch IV shoe with dark navy contrasting Swoosh and outsole.",
+    "tags": [
+      "white_sku",
+      "light_upper",
+      "contrasting_swoosh"
+    ]
+  },
+  "media/nike/air-monarch-work-3422506447952881.jpg": {
+    "media_type": "image",
+    "visual_summary": "All-black Nike Air Monarch IV shoe with tonal black Swoosh and midsole.",
+    "tags": [
+      "black_sku",
+      "all_black_shoe"
+    ]
+  },
+  "media/apple/android-trade-in-1059952120380116.jpg": {
+    "media_type": "image",
+    "visual_summary": "Dark black/space-black iPhone front-and-back product hero render.",
+    "tags": [
+      "dark_device_hero",
+      "black_iphone"
+    ]
+  },
+  "media/apple/iphone-trade-in-1446205074020714.jpg": {
+    "media_type": "image",
+    "visual_summary": "Light silver iPhone front-and-back product hero render.",
+    "tags": [
+      "light_silver_device_hero",
+      "silver_iphone"
+    ]
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+    "media_type": "image",
+    "visual_summary": "Single served cocoa-topped cup of 'tea'ramisu Da Hong Pao Milk tea with Cap alongside a Da Hong Pao tea swatch inset.",
+    "tags": [
+      "single_cup",
+      "da_hong_pao",
+      "cocoa_topped_cup",
+      "ingredient_inset",
+      "oolong"
+    ]
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+    "media_type": "image",
+    "visual_summary": "Two served Matcha cups side by side: (1) green-topped tea'ramisu Matcha Latte and (2) tea'ramisu Matcha Latte with Cap.",
+    "tags": [
+      "two_cups",
+      "both_matcha_presentations",
+      "green_topped_cup",
+      "matcha"
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": {
+    "media_type": "image",
+    "visual_summary": "Cover graphic showing multiple Stack Leatherette phone case colorways (blue, dark red, tan, black) with headline 'Stack Leatherette / A Finer Way To Stack'.",
+    "tags": [
+      "multiple_colorways_cover"
+    ]
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+    "media_type": "image",
+    "visual_summary": "Real hand holding a dark-red Stack Leatherette case on a phone with visible camera cutout.",
+    "tags": [
+      "single_image",
+      "real_hand_dark_red_case",
+      "visible_camera_cutout"
+    ]
+  },
+  "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+    "media_type": "image",
+    "visual_summary": "Ramp ad with headline 'AI costs. Clearer ownership. See spend by team, project or key where available.' showing $884K weekly spend and Claude Opus 4.6 card.",
+    "tags": [
+      "cost_ownership",
+      "team_project_key_ownership"
+    ]
+  },
+  "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+    "media_type": "image",
+    "visual_summary": "Ramp ad with headline 'AI spend changed. Know why. Trace changes by provider and model.' showing Cursor provider breakdown and output tokens.",
+    "tags": [
+      "provider_and_model",
+      "ai_spend_visibility"
+    ]
+  },
+  "media/renault/discover-kangoo-28046608111677272.jpg": {
+    "media_type": "image",
+    "visual_summary": "White Renault van with generic title 'RENAULT KANGOO VAN' and no E-Tech Electric trim badge in the artwork.",
+    "tags": [
+      "generic_kangoo_van_title"
+    ]
+  },
+  "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+    "media_type": "image",
+    "visual_summary": "White Renault electric van with explicit artwork headline 'RENAULT KANGOO E-TECH ELECTRIC'.",
+    "tags": [
+      "etech_electric_trim_in_artwork"
+    ]
+  },
+  "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+    "media_type": "image",
+    "visual_summary": "Written headline 'Anchoring furniture keeps homes safer' above caregiver holding drill in front of white dresser and child playing on floor.",
+    "tags": [
+      "written_anchoring_safety_headline",
+      "family_context"
+    ]
+  },
+  "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+    "media_type": "image",
+    "visual_summary": "Demonstration visual of a tilted white dresser with open drawers and a presenter gesturing caution, no headline.",
+    "tags": [
+      "tilted_dresser_open_drawers",
+      "demonstration_tilt_visual"
+    ]
+  },
+  "media/postman/api-platform-guide-908447204974668.jpg": {
+    "media_type": "image",
+    "visual_summary": "Postman guide cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' (general edition).",
+    "tags": [
+      "general_engineering_pdf"
+    ]
+  },
+  "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+    "media_type": "image",
+    "visual_summary": "Postman guide cover titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'.",
+    "tags": [
+      "financial_services_pdf"
+    ]
+  }
+}
