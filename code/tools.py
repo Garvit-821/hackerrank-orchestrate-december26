@@ -150,3 +150,85 @@ class DataStore:
         ).fetchall()
         return [dict(r) for r in rows]
 
+
+TOOL_SCHEMAS = [
+    {
+        "name": "retrieve_campaign_brief",
+        "description": "Retrieve the client's shared campaign brief (goal, target audience, qualifying outcome, budget, deadline).",
+        "parameters": ["campaign_id"],
+    },
+    {
+        "name": "query_case_scopes",
+        "description": "Retrieve client market/audience/placement scopes for a case_id with eligibility and max_spend_usd limits.",
+        "parameters": ["case_id"],
+    },
+    {
+        "name": "query_performance",
+        "description": "Query deliveries, outcome reports, secondary metric reports, and effective ad spend limits up to as_of.",
+        "parameters": ["scope_id", "success_event", "secondary_metric", "as_of"],
+    },
+    {
+        "name": "inspect_creative",
+        "description": "Inspect ad copy, CTA, multimodal media summary/tags, and played video segment timestamps up to as_of.",
+        "parameters": ["ad_id", "delivery_id", "as_of"],
+    },
+    {
+        "name": "query_ab_comparisons",
+        "description": "Retrieve completed A/B comparisons for given delivery_ids visible at as_of.",
+        "parameters": ["delivery_ids", "as_of"],
+    },
+]
+
+
+class AgentToolkit:
+    """Formal tool-execution wrapper recording every tool invocation for agent traces."""
+
+    def __init__(self, store: DataStore, media_index: Dict[str, Any]):
+        self.store = store
+        self.media_index = media_index
+        self.trace_calls: List[Dict[str, Any]] = []
+
+    def reset_trace(self) -> None:
+        self.trace_calls = []
+
+    def invoke(self, tool_name: str, **kwargs: Any) -> Any:
+        if tool_name == "retrieve_campaign_brief":
+            res = self.store.get_campaign_brief(kwargs["campaign_id"])
+            summary = res["file"] if res else "none"
+        elif tool_name == "query_case_scopes":
+            res = self.store.get_case_scopes(kwargs["case_id"])
+            summary = f"{len(res)} scopes"
+        elif tool_name == "query_performance":
+            sid = kwargs["scope_id"]
+            as_of = kwargs["as_of"]
+            dels = self.store.get_deliveries_for_scope(sid, as_of)
+            enriched = []
+            for d in dels:
+                did = d["delivery_id"]
+                enriched.append({
+                    "delivery": d,
+                    "outcomes": self.store.get_outcome_reports(did, kwargs["success_event"], as_of),
+                    "secondary": self.store.get_secondary_reports(did, kwargs["secondary_metric"], as_of),
+                    "ad_limit": self.store.get_ad_limit(sid, d["ad_id"], as_of),
+                })
+            res = enriched
+            summary = f"{len(dels)} deliveries"
+        elif tool_name == "inspect_creative":
+            ad = self.store.get_ad(kwargs["ad_id"])
+            segs = self.store.get_video_segments(kwargs["delivery_id"], kwargs["as_of"]) if kwargs.get("delivery_id") else []
+            paths = [p.strip() for p in (ad.get("media_path") or "").splitlines() if p.strip()] if ad else []
+            media_details = [self.media_index.get(p, {}) for p in paths]
+            res = {"ad": ad, "video_segments": segs, "media_details": media_details}
+            summary = f"ad={kwargs['ad_id']}, media_files={len(paths)}, segs={len(segs)}"
+        elif tool_name == "query_ab_comparisons":
+            res = self.store.get_ab_tests_for_deliveries(kwargs["delivery_ids"], kwargs["as_of"])
+            summary = f"{len(res)} comparison rows"
+        else:
+            raise ValueError(f"Unknown tool: {tool_name}")
+
+        self.trace_calls.append({
+            "tool": tool_name,
+            "args": {k: (v if not isinstance(v, list) else f"[{len(v)} items]") for k, v in kwargs.items()},
+            "result_summary": summary,
+        })
+        return res
