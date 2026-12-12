@@ -1,8 +1,10 @@
 import argparse
+import concurrent.futures
 import csv
 import json
 import sys
 from pathlib import Path
+from typing import Any, Dict, List
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -23,6 +25,20 @@ OUTPUT_COLUMNS = [
 ]
 
 
+def _process_request(
+    req: Dict[str, Any],
+    dataset_dir: str,
+    llm: LLMClient,
+    decision_metrics_scope: str,
+) -> Dict[str, Any]:
+    store = DataStore(dataset_dir)
+    try:
+        agent = CampaignAgent(store, llm=llm, decision_metrics_scope=decision_metrics_scope)
+        return agent.run_case(req)
+    finally:
+        store.close()
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run the Campaign Decision Agent on marketing requests.")
     parser.add_argument("--dataset-dir", default="dataset", help="Path to dataset directory")
@@ -38,23 +54,45 @@ def main() -> None:
         default="code/evaluation/scored_traces.jsonl",
         help="Path to write per-case agent execution traces",
     )
+    parser.add_argument(
+        "--decision-metrics-scope",
+        choices=["all", "eligible-only"],
+        default="all",
+        help="Include all case scopes or only eligible scopes in decision_metrics_json",
+    )
+    parser.add_argument("--workers", type=int, default=1, help="Number of worker threads for concurrent execution")
     parser.add_argument("--live-llm", action="store_true", help="Enable live LLM synthesis if API key is set")
     parser.add_argument("--cache-file", default="code/llm_cache.json", help="Path to LLM response cache")
     args = parser.parse_args()
 
-    store = DataStore(args.dataset_dir)
     llm = LLMClient(cache_path=args.cache_file, live_llm=args.live_llm)
-    agent = CampaignAgent(store, llm=llm)
 
     with open(args.input, "r", encoding="utf-8", newline="") as f:
         requests = list(csv.DictReader(f))
+
+    outputs: List[Dict[str, Any]]
+    if args.workers > 1:
+        outputs = [None] * len(requests)  # type: ignore
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+            fut_to_idx = {
+                pool.submit(_process_request, req, args.dataset_dir, llm, args.decision_metrics_scope): idx
+                for idx, req in enumerate(requests)
+            }
+            for fut in concurrent.futures.as_completed(fut_to_idx):
+                outputs[fut_to_idx[fut]] = fut.result()
+    else:
+        store = DataStore(args.dataset_dir)
+        agent = CampaignAgent(store, llm=llm, decision_metrics_scope=args.decision_metrics_scope)
+        outputs = [agent.run_case(req) for req in requests]
+        store.close()
+
+    llm.save_cache()
 
     results = []
     trace_path = Path(args.trace_out)
     trace_path.parent.mkdir(parents=True, exist_ok=True)
     with open(trace_path, "w", encoding="utf-8", newline="\n") as tf:
-        for req in requests:
-            out = agent.run_case(req)
+        for req, out in zip(requests, outputs):
             res = out["row"]
             results.append(res)
             trace_rec = {
@@ -70,8 +108,6 @@ def main() -> None:
                 "creative_rec_count": len(json.loads(res["creative_recommendations_json"])),
             }
             tf.write(json.dumps(trace_rec, separators=(",", ":")) + "\n")
-    llm.save_cache()
-    store.close()
 
     with open(args.output, "w", encoding="utf-8", newline="\n") as f:
         writer = csv.DictWriter(f, fieldnames=OUTPUT_COLUMNS, lineterminator="\n")
