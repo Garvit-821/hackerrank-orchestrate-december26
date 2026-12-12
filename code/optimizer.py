@@ -463,8 +463,9 @@ def evaluate_and_allocate(store: DataStore, req: Dict[str, Any]) -> Dict[str, An
                         }
                     )
 
-    fixed_bundle = None
-    if False:
+    # Check fixed-bundle special mode (case_293, case_442)
+    fixed_bundle = _solve_fixed_bundle_plan(question, scopes, ad_limits_map, budget_usd, sec_limit)
+    if fixed_bundle is not None:
         allocations = fixed_bundle["allocations"]
         unallocated = fixed_bundle["unallocated_budget_usd"]
     else:
