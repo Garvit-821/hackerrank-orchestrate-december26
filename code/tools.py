@@ -1,6 +1,6 @@
 import sqlite3
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Optional
+from typing import Any, Dict, List, Optional
 
 
 class DataStore:
@@ -82,6 +82,23 @@ class DataStore:
         ).fetchall()
         return [dict(r) for r in rows]
 
+    def get_funnel_reports(self, delivery_id: str, as_of: str) -> List[Dict[str, Any]]:
+        """Return latest stage='funnel' snapshot per event for a delivery up to as_of."""
+        rows = self._conn("outcome_reports").execute(
+            """
+            SELECT * FROM outcome_reports
+            WHERE delivery_id = ? AND stage = 'funnel' AND reported_on <= ?
+            ORDER BY event ASC, reported_on DESC, report_id DESC
+            """,
+            (delivery_id, as_of),
+        ).fetchall()
+        latest_by_event: Dict[str, Dict[str, Any]] = {}
+        for r in rows:
+            d = dict(r)
+            if d["event"] not in latest_by_event:
+                latest_by_event[d["event"]] = d
+        return list(latest_by_event.values())
+
     def get_secondary_reports(
         self, delivery_id: str, metric: str, as_of: str
     ) -> List[Dict[str, Any]]:
@@ -155,27 +172,59 @@ TOOL_SCHEMAS = [
     {
         "name": "retrieve_campaign_brief",
         "description": "Retrieve the client's shared campaign brief (goal, target audience, qualifying outcome, budget, deadline).",
-        "parameters": ["campaign_id"],
+        "parameters": {
+            "type": "object",
+            "properties": {"campaign_id": {"type": "string"}},
+            "required": ["campaign_id"],
+        },
     },
     {
         "name": "query_case_scopes",
         "description": "Retrieve client market/audience/placement scopes for a case_id with eligibility and max_spend_usd limits.",
-        "parameters": ["case_id"],
+        "parameters": {
+            "type": "object",
+            "properties": {"case_id": {"type": "string"}},
+            "required": ["case_id"],
+        },
     },
     {
         "name": "query_performance",
-        "description": "Query deliveries, outcome reports, secondary metric reports, and effective ad spend limits up to as_of.",
-        "parameters": ["scope_id", "success_event", "secondary_metric", "as_of"],
+        "description": "Query deliveries, funnel snapshots, outcome reports, secondary metric reports, and effective ad spend limits up to as_of.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "scope_id": {"type": "string"},
+                "success_event": {"type": "string"},
+                "secondary_metric": {"type": "string"},
+                "as_of": {"type": "string"},
+            },
+            "required": ["scope_id", "success_event", "secondary_metric", "as_of"],
+        },
     },
     {
         "name": "inspect_creative",
         "description": "Inspect ad copy, CTA, multimodal media summary/tags, and played video segment timestamps up to as_of.",
-        "parameters": ["ad_id", "delivery_id", "as_of"],
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "ad_id": {"type": "string"},
+                "delivery_id": {"type": "string"},
+                "as_of": {"type": "string"},
+            },
+            "required": ["ad_id", "as_of"],
+        },
     },
     {
         "name": "query_ab_comparisons",
         "description": "Retrieve completed A/B comparisons for given delivery_ids visible at as_of.",
-        "parameters": ["delivery_ids", "as_of"],
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "delivery_ids": {"type": "array", "items": {"type": "string"}},
+                "as_of": {"type": "string"},
+            },
+            "required": ["delivery_ids", "as_of"],
+        },
     },
 ]
 
@@ -207,6 +256,7 @@ class AgentToolkit:
                 did = d["delivery_id"]
                 enriched.append({
                     "delivery": d,
+                    "funnel": self.store.get_funnel_reports(did, as_of),
                     "outcomes": self.store.get_outcome_reports(did, kwargs["success_event"], as_of),
                     "secondary": self.store.get_secondary_reports(did, kwargs["secondary_metric"], as_of),
                     "ad_limit": self.store.get_ad_limit(sid, d["ad_id"], as_of),
