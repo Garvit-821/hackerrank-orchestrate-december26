@@ -311,3 +311,26 @@ def check_creative_eligibility(
 
     return True, "Creative cleared."
 
+
+def parse_per_ad_contributions(
+    question: str, ad_limits_by_ad: Dict[str, Dict[str, Any]]
+) -> Dict[str, float]:
+    """
+    Extract per-ad signed contribution values from either question text
+    (e.g., '$22 per qualifying unit for ad_09 and $25 for ad_11') or ad_limits.reason
+    (e.g., 'Contribution is $18.00 per qualifying order').
+    """
+    contribs: Dict[str, float] = {}
+    for m in re.finditer(r"\$(\d+(?:\.\d+)?)\s+(?:per qualifying (?:unit|order)\s+)?for\s+(ad_\d+)", question, re.I):
+        contribs[m.group(2)] = float(m.group(1))
+    for aid, lim in ad_limits_by_ad.items():
+        if not lim:
+            continue
+        reason = lim.get("reason") or ""
+        if "not approved for the current booking" in reason.lower():
+            continue
+        m = re.search(r"Contribution is \$(\d+(?:\.\d+)?)", reason, re.I)
+        if m:
+            contribs[aid] = float(m.group(1))
+    return contribs
+
