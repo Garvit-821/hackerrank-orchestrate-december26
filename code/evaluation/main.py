@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from creative_gate import check_creative_eligibility, parse_test_feasibility
+from creative_gate import check_creative_eligibility, parse_per_ad_contributions, parse_test_feasibility
 from tools import DataStore
 
 
@@ -33,13 +33,18 @@ def evaluate_row(
     question = req["question"]
     ql = question.lower()
     budget_usd = float(req["budget_usd"])
+    objective = req["objective"]
+    success_event = req["success_event"]
     sec_metric = req["secondary_metric"]
+    sec_op = req["secondary_operator"]
+    sec_limit = float(req["secondary_limit_pct"])
+    csv_ov = float(req["outcome_value_usd"]) if req.get("outcome_value_usd") else None
+    inc_cost = float(req["incentive_cost_usd"]) if req.get("incentive_cost_usd") else 0.0
 
     ev_errs: List[str] = []
     rs_errs: List[str] = []
     dc_errs: List[str] = []
 
-    # Parse JSON fields
     json_cols = [
         "allocations_json",
         "decision_metrics_json",
@@ -79,6 +84,8 @@ def evaluate_row(
     scopes = {s["scope_id"]: s for s in scopes_list}
     all_delivs = []
     all_ad_limits = []
+    ad_limits_map: Dict[tuple, Dict[str, Any]] = {}
+    ad_limits_by_ad: Dict[str, Dict[str, Any]] = {}
     for s in scopes_list:
         dels = store.get_deliveries_for_scope(s["scope_id"], as_of)
         all_delivs.extend(dels)
@@ -88,8 +95,9 @@ def evaluate_row(
             lim = store.get_ad_limit(s["scope_id"], d["ad_id"], as_of)
             if lim:
                 all_ad_limits.append(lim)
+                ad_limits_map[(s["scope_id"], d["ad_id"])] = lim
+                ad_limits_by_ad[d["ad_id"]] = lim
 
-    # Ensure zero post-cutoff deliveries or reports were leaked into evidence_refs
     for sid_ref in ref_ids:
         if sid_ref.startswith("delivery_"):
             d_obj = store.get_delivery_by_id(sid_ref)
@@ -103,8 +111,56 @@ def evaluate_row(
             ev_errs.append(f"visible comparison {cid} missing from evidence_refs")
 
     # ==========================================================
-    # PILLAR 2: REASONING & COMPARISON AUDIT
+    # PILLAR 2: REASONING, METRIC RECOMPUTATION & COMPARISON AUDIT
     # ==========================================================
+    per_ad_contribs = parse_per_ad_contributions(question, ad_limits_by_ad)
+    is_block_quote = ("no partial blocks" in ql) or ("at most one complete block" in ql)
+    is_full_budget_alt = ("full-budget alternatives" in ql) or (
+        objective == "net_value" and "project whole qualifying outcomes" in ql
+    )
+    is_fixed_bundle = "the bundle overlaps both standalone buys" in ql
+
+    # Recompute exact metrics per (ad_id, scope_id) from SQLite up to as_of
+    expected_metrics: Dict[tuple, Dict[str, Any]] = {}
+    for s in scopes_list:
+        sid = s["scope_id"]
+        dels = store.get_deliveries_for_scope(sid, as_of)
+        by_ad: Dict[str, List[Dict[str, Any]]] = {}
+        for d in dels:
+            by_ad.setdefault(d["ad_id"], []).append(d)
+        for aid, ad_dels in by_ad.items():
+            tot_spend = sum(float(d["spend_usd"]) for d in ad_dels)
+            tot_out = 0
+            has_o = False
+            sec_n = 0
+            sec_d = 0
+            has_s = False
+            for d in ad_dels:
+                o_reps = store.get_outcome_reports(d["delivery_id"], success_event, as_of)
+                if o_reps and o_reps[0]["count"] is not None:
+                    tot_out += int(o_reps[0]["count"])
+                    has_o = True
+                s_reps = store.get_secondary_reports(d["delivery_id"], sec_metric, as_of)
+                if s_reps and s_reps[0]["numerator"] is not None and s_reps[0]["denominator"] is not None:
+                    sec_n += int(s_reps[0]["numerator"])
+                    sec_d += int(s_reps[0]["denominator"])
+                    has_s = True
+            exp_sec = round((sec_n / sec_d) * 100.0, 2) if (has_s and sec_d > 0) else None
+            exp_prim = None
+            if has_o and not (is_block_quote or is_full_budget_alt):
+                ov = per_ad_contribs.get(aid, csv_ov if csv_ov is not None else 0.0)
+                if objective == "cost_per_outcome" and tot_out > 0:
+                    exp_prim = round(tot_spend / tot_out, 2)
+                elif objective == "net_value":
+                    exp_prim = round(tot_out * (ov - inc_cost) - tot_spend, 2)
+                elif objective == "max_confirmed_outcomes":
+                    exp_prim = tot_out
+            expected_metrics[(aid, sid)] = {
+                "primary": exp_prim,
+                "secondary": exp_sec,
+                "outcomes": tot_out if has_o else None,
+            }
+
     dms = parsed["decision_metrics_json"]
     for dm in dms:
         if not isinstance(dm, dict) or "primary" not in dm or "secondary" not in dm:
@@ -116,6 +172,17 @@ def evaluate_row(
         if dm["secondary"].get("status") not in ("confirmed", "pending", "unavailable", "partial_window", "projected"):
             rs_errs.append(f"Invalid secondary status: {dm['secondary'].get('status')}")
             break
+        key = (dm.get("ad_variant_id"), dm.get("scope", {}).get("scope_id"))
+        exp = expected_metrics.get(key)
+        if exp:
+            if dm["primary"].get("status") == "confirmed" and exp["primary"] is not None:
+                pv = dm["primary"].get("value")
+                if pv is None or abs(float(pv) - float(exp["primary"])) > 0.01:
+                    rs_errs.append(f"Primary metric drift for {key}: got {pv}, expected {exp['primary']}")
+            if dm["secondary"].get("status") == "confirmed" and exp["secondary"] is not None:
+                sv = dm["secondary"].get("value")
+                if sv is None or abs(float(sv) - float(exp["secondary"])) > 0.01:
+                    rs_errs.append(f"Secondary metric drift for {key}: got {sv}, expected {exp['secondary']}")
 
     cmps = parsed["comparisons_json"]
     analyzed_ids = set()
@@ -159,7 +226,6 @@ def evaluate_row(
             f"Budget mismatch: allocated ({total_alloc}) + unallocated ({unallocated}) != budget ({budget_usd})"
         )
 
-    # Check proposed test budget consistency against actual unallocated budget
     feas = parse_test_feasibility(question, all_ad_limits, unallocated, as_of, decision_deadline)
     if feas is not None:
         props = [c for c in cmps if c.get("status") == "proposed"]
@@ -178,8 +244,8 @@ def evaluate_row(
         if isinstance(dm, dict)
     }
     scope_totals: Dict[str, float] = {}
+    alloc_by_pair: Dict[tuple, float] = {}
 
-    is_block_quote = ("no partial blocks" in ql) or ("at most one complete block" in ql)
     if is_block_quote and len(allocs) > 1:
         dc_errs.append(f"Block-quote constraint violated: {len(allocs)} blocks allocated instead of <= 1")
 
@@ -190,6 +256,7 @@ def evaluate_row(
         sid = a.get("scope", {}).get("scope_id")
         ad_id = a.get("ad_variant_id")
         amt = float(a.get("allocation_usd", 0))
+        alloc_by_pair[(ad_id, sid)] = alloc_by_pair.get((ad_id, sid), 0.0) + amt
         if sid not in scopes:
             dc_errs.append(f"Allocated to unknown scope {sid}")
             continue
@@ -211,11 +278,38 @@ def evaluate_row(
 
         dm = dm_lookup.get((ad_id, sid))
         if dm:
-            if dm.get("secondary", {}).get("meets_limit") is not True:
-                if "the bundle overlaps both standalone buys" not in ql:
-                    dc_errs.append(f"Funded {ad_id} in {sid} without meets_limit=true")
+            if dm.get("secondary", {}).get("meets_limit") is not True and not is_fixed_bundle:
+                dc_errs.append(f"Funded {ad_id} in {sid} without meets_limit=true")
             if min_conf > 0 and (dm.get("qualifying_outcomes") or 0) < min_conf:
                 dc_errs.append(f"Funded {ad_id} below min_confirmed_outcomes ({min_conf})")
+
+    # Optimality check for standard allocations: no unused budget when valid candidate still has headroom
+    if unallocated > 0.01 and not (is_block_quote or is_full_budget_alt or is_fixed_bundle):
+        for (aid, sid), dm in dm_lookup.items():
+            sc = scopes.get(sid)
+            if not sc or int(sc["eligible"]) != 1:
+                continue
+            if dm.get("primary", {}).get("status") != "confirmed":
+                continue
+            if dm.get("secondary", {}).get("meets_limit") is not True:
+                continue
+            if min_conf > 0 and (dm.get("qualifying_outcomes") or 0) < min_conf:
+                continue
+            if objective == "net_value" and (dm.get("primary", {}).get("value") or 0) <= 0:
+                continue
+            if (dm.get("qualifying_outcomes") or 0) <= 0:
+                continue
+            ad_lim = ad_limits_map.get((sid, aid))
+            ad_obj = store.get_ad(aid)
+            segs = [sg for d in store.get_deliveries_for_scope(sid, as_of) if d["ad_id"] == aid for sg in store.get_video_segments(d["delivery_id"], as_of)]
+            c_ok, _ = check_creative_eligibility(ad_obj, segs, ad_lim["reason"] if ad_lim else "", question, sc)
+            if not c_ok:
+                continue
+            sc_rem = (float(sc["max_spend_usd"]) - scope_totals.get(sid, 0.0)) if sc["max_spend_usd"] is not None else budget_usd
+            ad_rem = (float(ad_lim["max_spend_usd"]) - alloc_by_pair.get((aid, sid), 0.0)) if (ad_lim and ad_lim["max_spend_usd"] is not None) else budget_usd
+            if min(unallocated, sc_rem, ad_rem) > 0.01:
+                dc_errs.append(f"Suboptimal allocation: ${unallocated} unallocated despite spare headroom on valid {aid} in {sid}")
+                break
 
     ev_status = "PASS" if not ev_errs else "FAIL"
     rs_status = "PASS" if not rs_errs else "FAIL"
@@ -229,7 +323,7 @@ def evaluate_row(
         "evidence": ev_status,
         "reasoning": rs_status,
         "decision": dc_status,
-        "reason": "Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied." if not all_errs else "; ".join(all_errs),
+        "reason": "Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied." if not all_errs else "; ".join(all_errs),
         "allocated_usd": int(total_alloc) if total_alloc == int(total_alloc) else round(total_alloc, 2),
         "unallocated_usd": int(unallocated) if unallocated == int(unallocated) else round(unallocated, 2),
         "evidence_count": len(refs),
