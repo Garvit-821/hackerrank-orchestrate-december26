@@ -8,503 +8,503 @@
 
 | case_id | verdict | evidence | reasoning | decision | allocated_usd | unallocated_usd | evidence_count | reason |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| case_36 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_37 | PASS | PASS | PASS | PASS | 100 | 30 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_38 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_41 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_43 | PASS | PASS | PASS | PASS | 160 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_44 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_46 | PASS | PASS | PASS | PASS | 135 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_47 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_48 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_49 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_50 | PASS | PASS | PASS | PASS | 115 | 51 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_52 | PASS | PASS | PASS | PASS | 150 | 0 | 20 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_54 | PASS | PASS | PASS | PASS | 150 | 10 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_55 | PASS | PASS | PASS | PASS | 60 | 60 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_57 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_58 | PASS | PASS | PASS | PASS | 120 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_59 | PASS | PASS | PASS | PASS | 135 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_60 | PASS | PASS | PASS | PASS | 150 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_61 | PASS | PASS | PASS | PASS | 140 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_62 | PASS | PASS | PASS | PASS | 62 | 63 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_63 | PASS | PASS | PASS | PASS | 131 | 14 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_64 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_65 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_67 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_68 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_70 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_71 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_72 | PASS | PASS | PASS | PASS | 120 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_73 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_74 | PASS | PASS | PASS | PASS | 160 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_75 | PASS | PASS | PASS | PASS | 130 | 0 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_76 | PASS | PASS | PASS | PASS | 135 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_77 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_78 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_80 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_81 | PASS | PASS | PASS | PASS | 155 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_82 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_83 | PASS | PASS | PASS | PASS | 77 | 78 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_85 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_86 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_87 | PASS | PASS | PASS | PASS | 65 | 65 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_88 | PASS | PASS | PASS | PASS | 149 | 17 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_89 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_90 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_91 | PASS | PASS | PASS | PASS | 147 | 27 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_93 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_94 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_99 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_100 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_101 | PASS | PASS | PASS | PASS | 135 | 0 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_102 | PASS | PASS | PASS | PASS | 130 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_103 | PASS | PASS | PASS | PASS | 108 | 22 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_106 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_107 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_109 | PASS | PASS | PASS | PASS | 67 | 68 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_111 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_112 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_113 | PASS | PASS | PASS | PASS | 109 | 65 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_114 | PASS | PASS | PASS | PASS | 160 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_115 | PASS | PASS | PASS | PASS | 125 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_116 | PASS | PASS | PASS | PASS | 150 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_117 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_118 | PASS | PASS | PASS | PASS | 77 | 78 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_119 | PASS | PASS | PASS | PASS | 65 | 65 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_121 | PASS | PASS | PASS | PASS | 122 | 62 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_122 | PASS | PASS | PASS | PASS | 139 | 37 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_123 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_124 | PASS | PASS | PASS | PASS | 72 | 73 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_126 | PASS | PASS | PASS | PASS | 145 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_127 | PASS | PASS | PASS | PASS | 145 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_128 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_129 | PASS | PASS | PASS | PASS | 70 | 70 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_131 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_132 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_133 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_134 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_135 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_138 | PASS | PASS | PASS | PASS | 135 | 46 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_139 | PASS | PASS | PASS | PASS | 80 | 80 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_140 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_141 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_142 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_143 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_145 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_147 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_148 | PASS | PASS | PASS | PASS | 60 | 60 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_149 | PASS | PASS | PASS | PASS | 120 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_150 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_151 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_152 | PASS | PASS | PASS | PASS | 150 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_153 | PASS | PASS | PASS | PASS | 153 | 43 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_155 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_156 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_157 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_158 | PASS | PASS | PASS | PASS | 155 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_160 | PASS | PASS | PASS | PASS | 135 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_161 | PASS | PASS | PASS | PASS | 125 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_162 | PASS | PASS | PASS | PASS | 155 | 0 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_164 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_165 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_166 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_168 | PASS | PASS | PASS | PASS | 72 | 73 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_169 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_170 | PASS | PASS | PASS | PASS | 140 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_171 | PASS | PASS | PASS | PASS | 145 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_172 | PASS | PASS | PASS | PASS | 77 | 78 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_173 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_175 | PASS | PASS | PASS | PASS | 130 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_176 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_177 | PASS | PASS | PASS | PASS | 125 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_178 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_179 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_180 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_182 | PASS | PASS | PASS | PASS | 133 | 63 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_183 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_184 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_188 | PASS | PASS | PASS | PASS | 118 | 32 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_189 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_190 | PASS | PASS | PASS | PASS | 135 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_191 | PASS | PASS | PASS | PASS | 75 | 75 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_192 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_193 | PASS | PASS | PASS | PASS | 135 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_195 | PASS | PASS | PASS | PASS | 150 | 10 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_196 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_197 | PASS | PASS | PASS | PASS | 142 | 13 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_198 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_199 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_200 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_201 | PASS | PASS | PASS | PASS | 115 | 45 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_202 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_205 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_207 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_208 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_209 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_210 | PASS | PASS | PASS | PASS | 62 | 63 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_211 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_212 | PASS | PASS | PASS | PASS | 112 | 43 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_213 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_214 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_215 | PASS | PASS | PASS | PASS | 160 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_216 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_217 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_218 | PASS | PASS | PASS | PASS | 160 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_219 | PASS | PASS | PASS | PASS | 130 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_221 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_222 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_224 | PASS | PASS | PASS | PASS | 120 | 10 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_225 | PASS | PASS | PASS | PASS | 75 | 75 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_226 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_227 | PASS | PASS | PASS | PASS | 77 | 78 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_228 | PASS | PASS | PASS | PASS | 145 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_229 | PASS | PASS | PASS | PASS | 135 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_231 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_232 | PASS | PASS | PASS | PASS | 67 | 68 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_233 | PASS | PASS | PASS | PASS | 171 | 44 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_234 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_235 | PASS | PASS | PASS | PASS | 65 | 65 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_236 | PASS | PASS | PASS | PASS | 105 | 25 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_237 | PASS | PASS | PASS | PASS | 135 | 0 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_238 | PASS | PASS | PASS | PASS | 130 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_240 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_241 | PASS | PASS | PASS | PASS | 140 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_242 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_243 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_244 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_245 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_246 | PASS | PASS | PASS | PASS | 125 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_247 | PASS | PASS | PASS | PASS | 107 | 13 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_249 | PASS | PASS | PASS | PASS | 130 | 0 | 28 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_250 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_251 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_253 | PASS | PASS | PASS | PASS | 145 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_254 | PASS | PASS | PASS | PASS | 80 | 80 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_255 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_256 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_257 | PASS | PASS | PASS | PASS | 140 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_258 | PASS | PASS | PASS | PASS | 105 | 35 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_260 | PASS | PASS | PASS | PASS | 60 | 60 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_261 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_263 | PASS | PASS | PASS | PASS | 67 | 68 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_264 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_265 | PASS | PASS | PASS | PASS | 110 | 40 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_266 | PASS | PASS | PASS | PASS | 100 | 30 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_267 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_268 | PASS | PASS | PASS | PASS | 130 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_270 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_272 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_273 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_274 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_275 | PASS | PASS | PASS | PASS | 130 | 25 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_276 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_277 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_281 | PASS | PASS | PASS | PASS | 62 | 63 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_282 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_283 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_285 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_287 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_288 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_289 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_290 | PASS | PASS | PASS | PASS | 80 | 80 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_291 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_293 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_294 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_295 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_296 | PASS | PASS | PASS | PASS | 155 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_297 | PASS | PASS | PASS | PASS | 160 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_298 | PASS | PASS | PASS | PASS | 75 | 75 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_299 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_300 | PASS | PASS | PASS | PASS | 140 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_302 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_303 | PASS | PASS | PASS | PASS | 150 | 0 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_304 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_305 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_306 | PASS | PASS | PASS | PASS | 140 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_307 | PASS | PASS | PASS | PASS | 151 | 9 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_308 | PASS | PASS | PASS | PASS | 112 | 8 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_309 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_311 | PASS | PASS | PASS | PASS | 60 | 60 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_312 | PASS | PASS | PASS | PASS | 145 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_313 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_314 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_315 | PASS | PASS | PASS | PASS | 150 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_316 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_317 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_318 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_319 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_320 | PASS | PASS | PASS | PASS | 140 | 10 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_322 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_323 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_325 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_326 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_327 | PASS | PASS | PASS | PASS | 60 | 60 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_328 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_329 | PASS | PASS | PASS | PASS | 150 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_330 | PASS | PASS | PASS | PASS | 102 | 33 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_331 | PASS | PASS | PASS | PASS | 120 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_332 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_333 | PASS | PASS | PASS | PASS | 150 | 0 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_334 | PASS | PASS | PASS | PASS | 102 | 33 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_335 | PASS | PASS | PASS | PASS | 75 | 75 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_336 | PASS | PASS | PASS | PASS | 140 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_337 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_339 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_340 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_342 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_343 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_346 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_347 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_348 | PASS | PASS | PASS | PASS | 150 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_349 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_350 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_351 | PASS | PASS | PASS | PASS | 155 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_352 | PASS | PASS | PASS | PASS | 144 | 71 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_353 | PASS | PASS | PASS | PASS | 105 | 35 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_354 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_355 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_358 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_359 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_360 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_361 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_362 | PASS | PASS | PASS | PASS | 155 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_364 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_365 | PASS | PASS | PASS | PASS | 160 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_366 | PASS | PASS | PASS | PASS | 72 | 73 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_367 | PASS | PASS | PASS | PASS | 65 | 65 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_370 | PASS | PASS | PASS | PASS | 80 | 80 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_371 | PASS | PASS | PASS | PASS | 155 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_372 | PASS | PASS | PASS | PASS | 150 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_374 | PASS | PASS | PASS | PASS | 170 | 37 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_375 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_376 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_377 | PASS | PASS | PASS | PASS | 130 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_378 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_379 | PASS | PASS | PASS | PASS | 125 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_380 | PASS | PASS | PASS | PASS | 135 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_382 | PASS | PASS | PASS | PASS | 140 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_383 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_384 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_385 | PASS | PASS | PASS | PASS | 65 | 65 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_386 | PASS | PASS | PASS | PASS | 140 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_387 | PASS | PASS | PASS | PASS | 160 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_388 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_389 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_390 | PASS | PASS | PASS | PASS | 75 | 75 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_391 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_392 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_393 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_394 | PASS | PASS | PASS | PASS | 130 | 0 | 28 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_395 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_396 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_397 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_398 | PASS | PASS | PASS | PASS | 125 | 0 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_399 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_400 | PASS | PASS | PASS | PASS | 120 | 0 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_401 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_402 | PASS | PASS | PASS | PASS | 135 | 10 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_404 | PASS | PASS | PASS | PASS | 145 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_406 | PASS | PASS | PASS | PASS | 72 | 73 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_407 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_408 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_409 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_411 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_412 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_413 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_414 | PASS | PASS | PASS | PASS | 143 | 41 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_415 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_416 | PASS | PASS | PASS | PASS | 140 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_417 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_418 | PASS | PASS | PASS | PASS | 150 | 0 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_419 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_421 | PASS | PASS | PASS | PASS | 140 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_422 | PASS | PASS | PASS | PASS | 120 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_423 | PASS | PASS | PASS | PASS | 70 | 70 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_424 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_425 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_426 | PASS | PASS | PASS | PASS | 135 | 46 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_427 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_429 | PASS | PASS | PASS | PASS | 0 | 140 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_430 | PASS | PASS | PASS | PASS | 107 | 38 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_431 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_432 | PASS | PASS | PASS | PASS | 67 | 68 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_433 | PASS | PASS | PASS | PASS | 110 | 30 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_434 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_435 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_436 | PASS | PASS | PASS | PASS | 72 | 73 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_437 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_438 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_440 | PASS | PASS | PASS | PASS | 138 | 7 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_441 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_442 | PASS | PASS | PASS | PASS | 100 | 20 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_443 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_444 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_446 | PASS | PASS | PASS | PASS | 122 | 54 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_447 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_448 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_449 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_450 | PASS | PASS | PASS | PASS | 160 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_451 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_452 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_453 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_454 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_455 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_456 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_457 | PASS | PASS | PASS | PASS | 150 | 0 | 19 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_458 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_459 | PASS | PASS | PASS | PASS | 110 | 30 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_460 | PASS | PASS | PASS | PASS | 155 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_461 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_462 | PASS | PASS | PASS | PASS | 62 | 63 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_463 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_464 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_465 | PASS | PASS | PASS | PASS | 145 | 10 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_466 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_467 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_468 | PASS | PASS | PASS | PASS | 155 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_469 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_470 | PASS | PASS | PASS | PASS | 0 | 135 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_471 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_472 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_473 | PASS | PASS | PASS | PASS | 77 | 78 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_474 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_477 | PASS | PASS | PASS | PASS | 116 | 14 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_479 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_480 | PASS | PASS | PASS | PASS | 135 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_481 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_482 | PASS | PASS | PASS | PASS | 67 | 68 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_483 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_484 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_485 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_486 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_487 | PASS | PASS | PASS | PASS | 60 | 60 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_488 | PASS | PASS | PASS | PASS | 155 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_490 | PASS | PASS | PASS | PASS | 163 | 41 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_491 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_492 | PASS | PASS | PASS | PASS | 77 | 78 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_494 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_495 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_497 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_498 | PASS | PASS | PASS | PASS | 72 | 73 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_499 | PASS | PASS | PASS | PASS | 160 | 0 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_500 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_501 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_502 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_503 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_505 | PASS | PASS | PASS | PASS | 110 | 40 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_507 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_510 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_512 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_513 | PASS | PASS | PASS | PASS | 0 | 135 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_514 | PASS | PASS | PASS | PASS | 62 | 63 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_515 | PASS | PASS | PASS | PASS | 150 | 0 | 11 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_516 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_517 | PASS | PASS | PASS | PASS | 150 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_518 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_519 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_520 | PASS | PASS | PASS | PASS | 123 | 7 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_521 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_522 | PASS | PASS | PASS | PASS | 62 | 63 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_523 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_525 | PASS | PASS | PASS | PASS | 70 | 70 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_526 | PASS | PASS | PASS | PASS | 100 | 30 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_528 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_529 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_531 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_532 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_533 | PASS | PASS | PASS | PASS | 150 | 10 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_534 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_535 | PASS | PASS | PASS | PASS | 140 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_536 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_537 | PASS | PASS | PASS | PASS | 100 | 30 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_538 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_539 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_541 | PASS | PASS | PASS | PASS | 130 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_542 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_543 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_544 | PASS | PASS | PASS | PASS | 150 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_545 | PASS | PASS | PASS | PASS | 65 | 65 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_546 | PASS | PASS | PASS | PASS | 107 | 38 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_547 | PASS | PASS | PASS | PASS | 155 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_548 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_550 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_551 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_552 | PASS | PASS | PASS | PASS | 105 | 35 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_553 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_554 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_555 | PASS | PASS | PASS | PASS | 70 | 70 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_556 | PASS | PASS | PASS | PASS | 107 | 38 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_557 | PASS | PASS | PASS | PASS | 62 | 63 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_559 | PASS | PASS | PASS | PASS | 62 | 63 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_561 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_562 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_565 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_567 | PASS | PASS | PASS | PASS | 155 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_568 | PASS | PASS | PASS | PASS | 125 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_569 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_570 | PASS | PASS | PASS | PASS | 130 | 0 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_571 | PASS | PASS | PASS | PASS | 67 | 68 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_572 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_573 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_574 | PASS | PASS | PASS | PASS | 150 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_575 | PASS | PASS | PASS | PASS | 110 | 40 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_576 | PASS | PASS | PASS | PASS | 67 | 68 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_577 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_578 | PASS | PASS | PASS | PASS | 70 | 70 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_579 | PASS | PASS | PASS | PASS | 140 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_580 | PASS | PASS | PASS | PASS | 160 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_581 | PASS | PASS | PASS | PASS | 145 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_582 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_584 | PASS | PASS | PASS | PASS | 115 | 45 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_585 | PASS | PASS | PASS | PASS | 110 | 40 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_586 | PASS | PASS | PASS | PASS | 139 | 16 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_587 | PASS | PASS | PASS | PASS | 135 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_588 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_589 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_590 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_591 | PASS | PASS | PASS | PASS | 112 | 43 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_592 | PASS | PASS | PASS | PASS | 147 | 57 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_593 | PASS | PASS | PASS | PASS | 130 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_595 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_596 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_597 | PASS | PASS | PASS | PASS | 62 | 63 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_598 | PASS | PASS | PASS | PASS | 142 | 65 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_599 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_600 | PASS | PASS | PASS | PASS | 130 | 10 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_601 | PASS | PASS | PASS | PASS | 130 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_602 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_603 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_604 | PASS | PASS | PASS | PASS | 150 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_605 | PASS | PASS | PASS | PASS | 107 | 38 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_606 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_607 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_608 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_609 | PASS | PASS | PASS | PASS | 65 | 65 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_610 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_611 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_612 | PASS | PASS | PASS | PASS | 145 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_613 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_614 | PASS | PASS | PASS | PASS | 116 | 19 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_617 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_618 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_619 | PASS | PASS | PASS | PASS | 80 | 80 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_620 | PASS | PASS | PASS | PASS | 105 | 35 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_621 | PASS | PASS | PASS | PASS | 120 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_622 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_624 | PASS | PASS | PASS | PASS | 150 | 0 | 23 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_625 | PASS | PASS | PASS | PASS | 128 | 27 | 16 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_626 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_627 | PASS | PASS | PASS | PASS | 130 | 0 | 18 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_628 | PASS | PASS | PASS | PASS | 150 | 10 | 15 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_629 | PASS | PASS | PASS | PASS | 77 | 78 | 12 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_631 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_632 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_634 | PASS | PASS | PASS | PASS | 155 | 0 | 9 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_635 | PASS | PASS | PASS | PASS | 130 | 0 | 10 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_638 | PASS | PASS | PASS | PASS | 150 | 0 | 17 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_639 | PASS | PASS | PASS | PASS | 0 | 150 | 20 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_640 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_641 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_642 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
-| case_643 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), comparisons/metrics verified, limits & optimality satisfied. |
+| case_36 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_37 | PASS | PASS | PASS | PASS | 100 | 30 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_38 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_41 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_43 | PASS | PASS | PASS | PASS | 160 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_44 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_46 | PASS | PASS | PASS | PASS | 135 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_47 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_48 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_49 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_50 | PASS | PASS | PASS | PASS | 115 | 51 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_52 | PASS | PASS | PASS | PASS | 150 | 0 | 20 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_54 | PASS | PASS | PASS | PASS | 150 | 10 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_55 | PASS | PASS | PASS | PASS | 60 | 60 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_57 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_58 | PASS | PASS | PASS | PASS | 120 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_59 | PASS | PASS | PASS | PASS | 135 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_60 | PASS | PASS | PASS | PASS | 150 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_61 | PASS | PASS | PASS | PASS | 140 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_62 | PASS | PASS | PASS | PASS | 62 | 63 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_63 | PASS | PASS | PASS | PASS | 131 | 14 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_64 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_65 | PASS | PASS | PASS | PASS | 135 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_67 | PASS | PASS | PASS | PASS | 155 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_68 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_70 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_71 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_72 | PASS | PASS | PASS | PASS | 120 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_73 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_74 | PASS | PASS | PASS | PASS | 160 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_75 | PASS | PASS | PASS | PASS | 130 | 0 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_76 | PASS | PASS | PASS | PASS | 135 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_77 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_78 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_80 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_81 | PASS | PASS | PASS | PASS | 155 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_82 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_83 | PASS | PASS | PASS | PASS | 77 | 78 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_85 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_86 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_87 | PASS | PASS | PASS | PASS | 65 | 65 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_88 | PASS | PASS | PASS | PASS | 149 | 17 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_89 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_90 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_91 | PASS | PASS | PASS | PASS | 147 | 27 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_93 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_94 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_99 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_100 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_101 | PASS | PASS | PASS | PASS | 135 | 0 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_102 | PASS | PASS | PASS | PASS | 130 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_103 | PASS | PASS | PASS | PASS | 108 | 22 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_106 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_107 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_109 | PASS | PASS | PASS | PASS | 67 | 68 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_111 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_112 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_113 | PASS | PASS | PASS | PASS | 109 | 65 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_114 | PASS | PASS | PASS | PASS | 160 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_115 | PASS | PASS | PASS | PASS | 125 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_116 | PASS | PASS | PASS | PASS | 150 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_117 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_118 | PASS | PASS | PASS | PASS | 77 | 78 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_119 | PASS | PASS | PASS | PASS | 65 | 65 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_121 | PASS | PASS | PASS | PASS | 122 | 62 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_122 | PASS | PASS | PASS | PASS | 139 | 37 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_123 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_124 | PASS | PASS | PASS | PASS | 72 | 73 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_126 | PASS | PASS | PASS | PASS | 145 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_127 | PASS | PASS | PASS | PASS | 145 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_128 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_129 | PASS | PASS | PASS | PASS | 70 | 70 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_131 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_132 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_133 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_134 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_135 | PASS | PASS | PASS | PASS | 135 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_138 | PASS | PASS | PASS | PASS | 135 | 46 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_139 | PASS | PASS | PASS | PASS | 80 | 80 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_140 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_141 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_142 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_143 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_145 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_147 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_148 | PASS | PASS | PASS | PASS | 60 | 60 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_149 | PASS | PASS | PASS | PASS | 120 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_150 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_151 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_152 | PASS | PASS | PASS | PASS | 150 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_153 | PASS | PASS | PASS | PASS | 153 | 43 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_155 | PASS | PASS | PASS | PASS | 155 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_156 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_157 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_158 | PASS | PASS | PASS | PASS | 155 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_160 | PASS | PASS | PASS | PASS | 135 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_161 | PASS | PASS | PASS | PASS | 125 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_162 | PASS | PASS | PASS | PASS | 155 | 0 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_164 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_165 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_166 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_168 | PASS | PASS | PASS | PASS | 72 | 73 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_169 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_170 | PASS | PASS | PASS | PASS | 140 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_171 | PASS | PASS | PASS | PASS | 145 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_172 | PASS | PASS | PASS | PASS | 77 | 78 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_173 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_175 | PASS | PASS | PASS | PASS | 130 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_176 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_177 | PASS | PASS | PASS | PASS | 125 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_178 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_179 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_180 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_182 | PASS | PASS | PASS | PASS | 133 | 63 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_183 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_184 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_188 | PASS | PASS | PASS | PASS | 118 | 32 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_189 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_190 | PASS | PASS | PASS | PASS | 135 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_191 | PASS | PASS | PASS | PASS | 75 | 75 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_192 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_193 | PASS | PASS | PASS | PASS | 135 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_195 | PASS | PASS | PASS | PASS | 150 | 10 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_196 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_197 | PASS | PASS | PASS | PASS | 142 | 13 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_198 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_199 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_200 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_201 | PASS | PASS | PASS | PASS | 115 | 45 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_202 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_205 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_207 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_208 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_209 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_210 | PASS | PASS | PASS | PASS | 62 | 63 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_211 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_212 | PASS | PASS | PASS | PASS | 112 | 43 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_213 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_214 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_215 | PASS | PASS | PASS | PASS | 160 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_216 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_217 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_218 | PASS | PASS | PASS | PASS | 160 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_219 | PASS | PASS | PASS | PASS | 130 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_221 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_222 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_224 | PASS | PASS | PASS | PASS | 120 | 10 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_225 | PASS | PASS | PASS | PASS | 75 | 75 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_226 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_227 | PASS | PASS | PASS | PASS | 77 | 78 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_228 | PASS | PASS | PASS | PASS | 145 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_229 | PASS | PASS | PASS | PASS | 135 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_231 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_232 | PASS | PASS | PASS | PASS | 67 | 68 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_233 | PASS | PASS | PASS | PASS | 171 | 44 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_234 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_235 | PASS | PASS | PASS | PASS | 65 | 65 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_236 | PASS | PASS | PASS | PASS | 105 | 25 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_237 | PASS | PASS | PASS | PASS | 135 | 0 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_238 | PASS | PASS | PASS | PASS | 130 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_240 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_241 | PASS | PASS | PASS | PASS | 140 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_242 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_243 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_244 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_245 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_246 | PASS | PASS | PASS | PASS | 125 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_247 | PASS | PASS | PASS | PASS | 107 | 13 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_249 | PASS | PASS | PASS | PASS | 130 | 0 | 28 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_250 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_251 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_253 | PASS | PASS | PASS | PASS | 145 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_254 | PASS | PASS | PASS | PASS | 80 | 80 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_255 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_256 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_257 | PASS | PASS | PASS | PASS | 140 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_258 | PASS | PASS | PASS | PASS | 105 | 35 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_260 | PASS | PASS | PASS | PASS | 60 | 60 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_261 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_263 | PASS | PASS | PASS | PASS | 67 | 68 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_264 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_265 | PASS | PASS | PASS | PASS | 110 | 40 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_266 | PASS | PASS | PASS | PASS | 100 | 30 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_267 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_268 | PASS | PASS | PASS | PASS | 130 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_270 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_272 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_273 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_274 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_275 | PASS | PASS | PASS | PASS | 130 | 25 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_276 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_277 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_281 | PASS | PASS | PASS | PASS | 62 | 63 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_282 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_283 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_285 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_287 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_288 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_289 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_290 | PASS | PASS | PASS | PASS | 80 | 80 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_291 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_293 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_294 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_295 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_296 | PASS | PASS | PASS | PASS | 155 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_297 | PASS | PASS | PASS | PASS | 160 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_298 | PASS | PASS | PASS | PASS | 75 | 75 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_299 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_300 | PASS | PASS | PASS | PASS | 140 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_302 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_303 | PASS | PASS | PASS | PASS | 150 | 0 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_304 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_305 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_306 | PASS | PASS | PASS | PASS | 140 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_307 | PASS | PASS | PASS | PASS | 151 | 9 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_308 | PASS | PASS | PASS | PASS | 112 | 8 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_309 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_311 | PASS | PASS | PASS | PASS | 60 | 60 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_312 | PASS | PASS | PASS | PASS | 145 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_313 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_314 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_315 | PASS | PASS | PASS | PASS | 150 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_316 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_317 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_318 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_319 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_320 | PASS | PASS | PASS | PASS | 140 | 10 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_322 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_323 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_325 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_326 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_327 | PASS | PASS | PASS | PASS | 60 | 60 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_328 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_329 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_330 | PASS | PASS | PASS | PASS | 102 | 33 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_331 | PASS | PASS | PASS | PASS | 120 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_332 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_333 | PASS | PASS | PASS | PASS | 150 | 0 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_334 | PASS | PASS | PASS | PASS | 102 | 33 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_335 | PASS | PASS | PASS | PASS | 75 | 75 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_336 | PASS | PASS | PASS | PASS | 140 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_337 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_339 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_340 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_342 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_343 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_346 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_347 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_348 | PASS | PASS | PASS | PASS | 150 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_349 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_350 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_351 | PASS | PASS | PASS | PASS | 155 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_352 | PASS | PASS | PASS | PASS | 144 | 71 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_353 | PASS | PASS | PASS | PASS | 105 | 35 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_354 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_355 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_358 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_359 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_360 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_361 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_362 | PASS | PASS | PASS | PASS | 155 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_364 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_365 | PASS | PASS | PASS | PASS | 160 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_366 | PASS | PASS | PASS | PASS | 72 | 73 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_367 | PASS | PASS | PASS | PASS | 65 | 65 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_370 | PASS | PASS | PASS | PASS | 80 | 80 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_371 | PASS | PASS | PASS | PASS | 155 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_372 | PASS | PASS | PASS | PASS | 150 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_374 | PASS | PASS | PASS | PASS | 170 | 37 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_375 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_376 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_377 | PASS | PASS | PASS | PASS | 130 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_378 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_379 | PASS | PASS | PASS | PASS | 125 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_380 | PASS | PASS | PASS | PASS | 135 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_382 | PASS | PASS | PASS | PASS | 140 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_383 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_384 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_385 | PASS | PASS | PASS | PASS | 65 | 65 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_386 | PASS | PASS | PASS | PASS | 140 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_387 | PASS | PASS | PASS | PASS | 160 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_388 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_389 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_390 | PASS | PASS | PASS | PASS | 75 | 75 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_391 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_392 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_393 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_394 | PASS | PASS | PASS | PASS | 130 | 0 | 28 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_395 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_396 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_397 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_398 | PASS | PASS | PASS | PASS | 125 | 0 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_399 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_400 | PASS | PASS | PASS | PASS | 120 | 0 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_401 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_402 | PASS | PASS | PASS | PASS | 135 | 10 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_404 | PASS | PASS | PASS | PASS | 145 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_406 | PASS | PASS | PASS | PASS | 72 | 73 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_407 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_408 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_409 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_411 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_412 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_413 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_414 | PASS | PASS | PASS | PASS | 143 | 41 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_415 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_416 | PASS | PASS | PASS | PASS | 140 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_417 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_418 | PASS | PASS | PASS | PASS | 150 | 0 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_419 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_421 | PASS | PASS | PASS | PASS | 140 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_422 | PASS | PASS | PASS | PASS | 120 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_423 | PASS | PASS | PASS | PASS | 70 | 70 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_424 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_425 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_426 | PASS | PASS | PASS | PASS | 135 | 46 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_427 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_429 | PASS | PASS | PASS | PASS | 0 | 140 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_430 | PASS | PASS | PASS | PASS | 107 | 38 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_431 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_432 | PASS | PASS | PASS | PASS | 67 | 68 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_433 | PASS | PASS | PASS | PASS | 110 | 30 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_434 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_435 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_436 | PASS | PASS | PASS | PASS | 72 | 73 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_437 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_438 | PASS | PASS | PASS | PASS | 135 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_440 | PASS | PASS | PASS | PASS | 138 | 7 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_441 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_442 | PASS | PASS | PASS | PASS | 100 | 20 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_443 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_444 | PASS | PASS | PASS | PASS | 95 | 25 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_446 | PASS | PASS | PASS | PASS | 122 | 54 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_447 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_448 | PASS | PASS | PASS | PASS | 130 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_449 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_450 | PASS | PASS | PASS | PASS | 160 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_451 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_452 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_453 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_454 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_455 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_456 | PASS | PASS | PASS | PASS | 160 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_457 | PASS | PASS | PASS | PASS | 150 | 0 | 19 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_458 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_459 | PASS | PASS | PASS | PASS | 110 | 30 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_460 | PASS | PASS | PASS | PASS | 155 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_461 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_462 | PASS | PASS | PASS | PASS | 62 | 63 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_463 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_464 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_465 | PASS | PASS | PASS | PASS | 145 | 10 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_466 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_467 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_468 | PASS | PASS | PASS | PASS | 155 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_469 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_470 | PASS | PASS | PASS | PASS | 0 | 135 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_471 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_472 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_473 | PASS | PASS | PASS | PASS | 77 | 78 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_474 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_477 | PASS | PASS | PASS | PASS | 116 | 14 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_479 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_480 | PASS | PASS | PASS | PASS | 135 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_481 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_482 | PASS | PASS | PASS | PASS | 67 | 68 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_483 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_484 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_485 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_486 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_487 | PASS | PASS | PASS | PASS | 60 | 60 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_488 | PASS | PASS | PASS | PASS | 155 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_490 | PASS | PASS | PASS | PASS | 163 | 41 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_491 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_492 | PASS | PASS | PASS | PASS | 77 | 78 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_494 | PASS | PASS | PASS | PASS | 125 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_495 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_497 | PASS | PASS | PASS | PASS | 145 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_498 | PASS | PASS | PASS | PASS | 72 | 73 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_499 | PASS | PASS | PASS | PASS | 160 | 0 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_500 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_501 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_502 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_503 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_505 | PASS | PASS | PASS | PASS | 110 | 40 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_507 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_510 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_512 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_513 | PASS | PASS | PASS | PASS | 0 | 135 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_514 | PASS | PASS | PASS | PASS | 62 | 63 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_515 | PASS | PASS | PASS | PASS | 150 | 0 | 11 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_516 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_517 | PASS | PASS | PASS | PASS | 150 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_518 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_519 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_520 | PASS | PASS | PASS | PASS | 123 | 7 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_521 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_522 | PASS | PASS | PASS | PASS | 62 | 63 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_523 | PASS | PASS | PASS | PASS | 120 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_525 | PASS | PASS | PASS | PASS | 70 | 70 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_526 | PASS | PASS | PASS | PASS | 100 | 30 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_528 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_529 | PASS | PASS | PASS | PASS | 97 | 28 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_531 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_532 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_533 | PASS | PASS | PASS | PASS | 150 | 10 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_534 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_535 | PASS | PASS | PASS | PASS | 140 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_536 | PASS | PASS | PASS | PASS | 140 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_537 | PASS | PASS | PASS | PASS | 100 | 30 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_538 | PASS | PASS | PASS | PASS | 135 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_539 | PASS | PASS | PASS | PASS | 120 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_541 | PASS | PASS | PASS | PASS | 130 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_542 | PASS | PASS | PASS | PASS | 140 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_543 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_544 | PASS | PASS | PASS | PASS | 150 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_545 | PASS | PASS | PASS | PASS | 65 | 65 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_546 | PASS | PASS | PASS | PASS | 107 | 38 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_547 | PASS | PASS | PASS | PASS | 155 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_548 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_550 | PASS | PASS | PASS | PASS | 125 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_551 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_552 | PASS | PASS | PASS | PASS | 105 | 35 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_553 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_554 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_555 | PASS | PASS | PASS | PASS | 70 | 70 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_556 | PASS | PASS | PASS | PASS | 107 | 38 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_557 | PASS | PASS | PASS | PASS | 62 | 63 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_559 | PASS | PASS | PASS | PASS | 62 | 63 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_561 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_562 | PASS | PASS | PASS | PASS | 130 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_565 | PASS | PASS | PASS | PASS | 120 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_567 | PASS | PASS | PASS | PASS | 155 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_568 | PASS | PASS | PASS | PASS | 125 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_569 | PASS | PASS | PASS | PASS | 125 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_570 | PASS | PASS | PASS | PASS | 130 | 0 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_571 | PASS | PASS | PASS | PASS | 67 | 68 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_572 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_573 | PASS | PASS | PASS | PASS | 145 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_574 | PASS | PASS | PASS | PASS | 150 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_575 | PASS | PASS | PASS | PASS | 110 | 40 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_576 | PASS | PASS | PASS | PASS | 67 | 68 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_577 | PASS | PASS | PASS | PASS | 125 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_578 | PASS | PASS | PASS | PASS | 70 | 70 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_579 | PASS | PASS | PASS | PASS | 140 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_580 | PASS | PASS | PASS | PASS | 160 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_581 | PASS | PASS | PASS | PASS | 145 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_582 | PASS | PASS | PASS | PASS | 150 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_584 | PASS | PASS | PASS | PASS | 115 | 45 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_585 | PASS | PASS | PASS | PASS | 110 | 40 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_586 | PASS | PASS | PASS | PASS | 139 | 16 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_587 | PASS | PASS | PASS | PASS | 135 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_588 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_589 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_590 | PASS | PASS | PASS | PASS | 120 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_591 | PASS | PASS | PASS | PASS | 112 | 43 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_592 | PASS | PASS | PASS | PASS | 147 | 57 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_593 | PASS | PASS | PASS | PASS | 130 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_595 | PASS | PASS | PASS | PASS | 150 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_596 | PASS | PASS | PASS | PASS | 160 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_597 | PASS | PASS | PASS | PASS | 62 | 63 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_598 | PASS | PASS | PASS | PASS | 142 | 65 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_599 | PASS | PASS | PASS | PASS | 135 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_600 | PASS | PASS | PASS | PASS | 130 | 10 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_601 | PASS | PASS | PASS | PASS | 130 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_602 | PASS | PASS | PASS | PASS | 120 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_603 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_604 | PASS | PASS | PASS | PASS | 150 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_605 | PASS | PASS | PASS | PASS | 107 | 38 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_606 | PASS | PASS | PASS | PASS | 125 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_607 | PASS | PASS | PASS | PASS | 155 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_608 | PASS | PASS | PASS | PASS | 145 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_609 | PASS | PASS | PASS | PASS | 65 | 65 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_610 | PASS | PASS | PASS | PASS | 155 | 0 | 13 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_611 | PASS | PASS | PASS | PASS | 125 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_612 | PASS | PASS | PASS | PASS | 145 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_613 | PASS | PASS | PASS | PASS | 145 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_614 | PASS | PASS | PASS | PASS | 116 | 19 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_617 | PASS | PASS | PASS | PASS | 125 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_618 | PASS | PASS | PASS | PASS | 160 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_619 | PASS | PASS | PASS | PASS | 80 | 80 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_620 | PASS | PASS | PASS | PASS | 105 | 35 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_621 | PASS | PASS | PASS | PASS | 120 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_622 | PASS | PASS | PASS | PASS | 130 | 0 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_624 | PASS | PASS | PASS | PASS | 150 | 0 | 23 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_625 | PASS | PASS | PASS | PASS | 128 | 27 | 16 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_626 | PASS | PASS | PASS | PASS | 160 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_627 | PASS | PASS | PASS | PASS | 130 | 0 | 18 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_628 | PASS | PASS | PASS | PASS | 150 | 10 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_629 | PASS | PASS | PASS | PASS | 77 | 78 | 12 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_631 | PASS | PASS | PASS | PASS | 130 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_632 | PASS | PASS | PASS | PASS | 155 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_634 | PASS | PASS | PASS | PASS | 155 | 0 | 9 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_635 | PASS | PASS | PASS | PASS | 130 | 0 | 10 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_638 | PASS | PASS | PASS | PASS | 150 | 0 | 17 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_639 | PASS | PASS | PASS | PASS | 0 | 150 | 20 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_640 | PASS | PASS | PASS | PASS | 120 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_641 | PASS | PASS | PASS | PASS | 120 | 0 | 15 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_642 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
+| case_643 | PASS | PASS | PASS | PASS | 140 | 0 | 14 | Evidence retrieved (cutoff-safe), SQLite metrics & comparisons verified, limits & optimality satisfied. |
